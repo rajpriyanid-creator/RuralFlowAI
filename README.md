@@ -113,6 +113,4 @@ consumes.
 
 Rajpriyan S - Anna Uni
 
-## License
 
-[Add a license before publishing, e.g. MIT.]
