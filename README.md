@@ -171,6 +171,4 @@ consumes.
 
 **Rajpriyan S** — Anna University
 
-## License
-
 [Add a license before publishing, e.g. MIT.]
